@@ -1,0 +1,30 @@
+/* Desktop homepage compact card layout so banner, author card and all 3 posts fit cleanly */
+@media (min-width: 769px) {
+  #scroll-down { display: none !important; }
+  #recent-posts .recent-post-item {
+    height: 142px !important;
+    margin-bottom: 10px !important;
+    display: flex !important;
+    align-items: stretch !important;
+  }
+  #recent-posts .recent-post-item .post_cover {
+    height: 142px !important;
+    width: 36% !important;
+    flex: 0 0 36% !important;
+    max-width: 36% !important;
+    overflow: hidden;
+    position: relative;
+  }
+  #recent-posts .recent-post-item .post_cover img.post-bg {
+    width: 100% !important;
+    height: 142px !important;
+    object-fit: cover !important;
+    margin: 0 !important;
+    position: static !important;
+  }
+  #recent-posts .recent-post-item > .recent-post-info {
+    padding: 10px 18px !important;
+    width: 64% !important;
+    height: 142px !important;
+  }
+}
